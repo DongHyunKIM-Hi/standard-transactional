@@ -1,5 +1,6 @@
 package org.example.standardtransactional;
 
+import java.io.IOException;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import org.example.standardtransactional.service.OrderService;
@@ -15,7 +16,7 @@ public class OrderController {
     private final OrderService orderService;
 
     @PostMapping
-    public void order() {
+    public void order() throws IOException {
         orderService.processOrder();
     }
 }
